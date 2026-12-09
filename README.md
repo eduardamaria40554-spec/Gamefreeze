@@ -1,2 +1,2 @@
 # GameFreeze
-Monitor automático de jogos para Android, com desativação temporária e reversível de aplicativos por Shizuku. Protótipo; não testado no HyperOS. Não desinstale enquanto houver restaurações pendentes. Proteja apps importantes e mantenha Shizuku ativo.
+Protótipo Android 11+ para monitorar jogos e desativar temporariamente apps de terceiros com Shizuku. Configure jogos e exceções, autorize acesso de uso e Shizuku, e mantenha o monitor ativo. Proteja apps essenciais de comunicação e autenticação. Não desinstale durante uma sessão; use Restaurar e parar e confirme que não há pendências. Em caso de reinício ou interrupção do Shizuku, reinicie Shizuku e restaure manualmente. Não testado no HyperOS. APK de teste via GitHub Actions, sem garantia de aumento de FPS.
